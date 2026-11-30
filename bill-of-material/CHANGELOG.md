@@ -1,4 +1,28 @@
 
+# Release Date
+
+## Release Version
+- Release notes [here](https://www.moengage.com/docs/release-notes/sdks/android#30th-november-2026)
+- [patch] moe-android-sdk updated to 15.05.01
+- [patch] cards-ui updated to 4.2.1
+- [patch] cards-ui-compose updated to 1.0.2
+- [patch] inbox-ui updated to 5.0.2
+- [patch] cards-core updated to 4.0.4
+- [patch] geofence updated to 6.1.2
+- [patch] hms-pushkit updated to 7.2.1
+- [patch] inapp updated to 11.3.1
+- [patch] inbox-core updated to 5.0.3
+- [patch] push-amp updated to 7.0.3
+- [patch] realtime-trigger updated to 5.1.1
+- [patch] rich-notification updated to 7.3.1
+- [patch] security updated to 5.0.2
+- [patch] encrypted-storage updated to 4.0.2
+- [patch] personalization-core updated to 2.2.2
+- [patch] recommendations updated to 1.0.2
+- [patch] moengage-segment-kotlin-destination updated to 4.5.1
+- [patch] mparticle-android-integration-moengage updated to 3.5.1
+
+
 # 16-11-2026
 
 ## 4.7.0
